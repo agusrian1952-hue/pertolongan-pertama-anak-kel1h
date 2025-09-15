@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "Kepala Benjol",
+    "summary": "Benjolan akibat benturan pada kepala. Perhatikan gejala dan pantau 24-48 jam.",
+    "steps": [
+      "Kompres es 10-15 menit",
+      "Berikan obat pereda nyeri sesuai anjuran dokter",
+      "Istirahat dan pantau"
+    ],
+    "video": "https://www.youtube.com/watch?v=example1"
+  },
+  {
+    "id": 2,
+    "title": "Luka (Tersayat/Terjatuh)",
+    "summary": "Luka pada kulit akibat trauma tajam atau tumpul.",
+    "steps": [
+      "Cuci tangan",
+      "Bersihkan luka dengan air mengalir",
+      "Tutup dengan kasa steril"
+    ],
+    "video": "https://youtu.be/PAMZfCHulJk?si=wDIn7SZlV_QgOQho"
+  },
+  {
+    "id": 3,
+    "title": "Tersedak",
+    "summary": "Benda asing menyumbat saluran napas; berbahaya jika tidak cepat ditangani.",
+    "steps": [
+      "Tanya korban untuk batuk",
+      "5 tepukan punggung antara tulang belikat",
+      "Heimlich sesuai usia jika perlu",
+      "Panggil ambulans jika gagal"
+    ],
+    "video": "https://youtu.be/FNSJ4NiRyFI?si=G6Z3DYVbeu7VBjW4"
+  },
+  {
+    "id": 4,
+    "title": "Tenggelam",
+    "summary": "Cairan masuk saluran napas; penanganan cepat penting.",
+    "steps": [
+      "Pindahkan ke tempat aman",
+      "Periksa respon dan napas",
+      "Buka jalan napas, keluarkan air dari mulut",
+      "Lakukan kompresi jika perlu"
+    ],
+    "video": "https://youtu.be/7lRaNzWumB4?si=JpYN-bcrq1nw8KKP"
+  },
+  {
+    "id": 5,
+    "title": "Keracunan",
+    "summary": "Konsumsi zat berbahaya; identifikasi zat dan segera ke IGD.",
+    "steps": [
+      "Jangan paksa muntah",
+      "Identifikasi zat & bawa kemasan ke IGD",
+      "Beri cairan jika dianjurkan"
+    ],
+    "video": "https://youtu.be/4wwtaMRc3Zs?si=oReOiez_e7dEoh7e"
+  },
+  {
+    "id": 6,
+    "title": "Luka Bakar (Grade 1)",
+    "summary": "Luka bakar superficial yang mengenai epidermis.",
+    "steps": [
+      "Aliri air mengalir 20 menit",
+      "Jangan gunakan es atau pasta gigi",
+      "Oles salep antibiotik jika dianjurkan",
+      "Tutup perban steril"
+    ],
+    "video": "https://youtu.be/1ZRWfJJkxWs?si=NTDgBgU9d1csMTPx"
+  },
+  {
+    "id": 7,
+    "title": "Mimisan",
+    "summary": "Perdarahan hidung; biasa terjadi dan bisa dihentikan dengan langkah sederhana.",
+    "steps": [
+      "Dudukkan anak, condongkan kepala ke depan",
+      "Tekan bagian lunak hidung 10-15 menit",
+      "Kompres dingin di pangkal hidung"
+    ],
+    "video": "https://youtu.be/RLVmFdFDZQ8?si=OFXvCi6LMNbXBrD5"
+  },
+  {
+    "id": 8,
+    "title": "Keseleo (Sprain)",
+    "summary": "Cedera ligamen akibat gerakan/trauma; lakukan metode R.I.C.E.",
+    "steps": [
+      "Istirahat (Rest)",
+      "Kompres es (Ice)",
+      "Kompresi/Perban (Compression)",
+      "Tinggikan anggota (Elevation)"
+    ],
+    "video": "https://youtu.be/7mFrgNNFtz4?si=twoabpU2QaSSThhb"
+  },
+  {
+    "id": 9,
+    "title": "Demam",
+    "summary": "Suhu tubuh di atas normal; perhatikan batas usia dan derajat demam.",
+    "steps": [
+      "Berikan cairan cukup",
+      "Kompres hangat",
+      "Lepas pakaian berlebih",
+      "Segera ke dokter jika kriteria berbahaya"
+    ],
+    "video": "https://youtu.be/HglD41N_0Nw?si=6vbtfwVw0NaVvDJ0"
+  }
+]
